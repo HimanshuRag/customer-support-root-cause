@@ -1,0 +1,6 @@
+reason,cases,repeated_cases,repeat_tickets,first_contact_resolutions,escalated_cases,repeat_rate_pct,fcr_pct,escalation_rate_pct,repeat_volume_rank
+Refund status,376,139,139,146,47,37.0,38.8,12.5,1
+Late delivery,376,76,76,194,77,20.2,51.6,20.5,2
+Payment error,360,50,50,230,43,13.9,63.9,11.9,3
+Missing item,349,41,41,234,34,11.7,67.0,9.7,4
+Account access,341,22,22,293,10,6.5,85.9,2.9,5
